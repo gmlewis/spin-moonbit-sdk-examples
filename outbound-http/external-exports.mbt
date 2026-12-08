@@ -1,4 +1,5 @@
 ///|
+#export_name("cabi_realloc")
 pub fn cabi_realloc(
   src_offset : Int32,
   src_size : Int32,
@@ -9,6 +10,7 @@ pub fn cabi_realloc(
 }
 
 ///|
+#export_name("wasi:http/incoming-handler@0.2.0#handle")
 pub fn wasmExportHandle(p0 : Int32, p1 : Int32) -> Unit {
   handle(
     @types.IncomingRequest::IncomingRequest(p0),
